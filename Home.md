@@ -9,7 +9,7 @@ Main activity
 
 ***
 New wine activity
-<img src="https://imgur.com/4CLWt2a"/>
+![]([img]https://i.imgur.com/4CLWt2a.jpg[/img])
 
 ***
 Edit wine activity
