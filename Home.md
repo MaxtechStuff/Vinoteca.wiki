@@ -5,10 +5,12 @@ Also you can edit or delete a wine of the list by holding for a few secconds the
 
 ***
 Main activity
-![main](https://imgur.com/asrNnWf)
+
 
 ***
 New wine activity
+![](https://imgur.com/a/0mEMZyK)
+<img src="https://imgur.com/a/0mEMZyK">NewWineActivity</img>
 
 ***
 Edit wine activity
